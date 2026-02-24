@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="4200" height="3200" xmlns="http://www.w3.org/2000/svg">
+
+<style>
+    .layer { fill:#0B0F14; stroke:#00C2FF; stroke-width:5; rx:40; ry:40; }
+    .zone { fill:#111827; stroke:#38BDF8; stroke-width:3; rx:25; ry:25; }
+    .module { fill:#1F2937; stroke:#60A5FA; stroke-width:2; rx:18; ry:18; }
+    .text { fill:#FFFFFF; font-family:Arial, sans-serif; font-size:28px; }
+    .title { fill:#00C2FF; font-family:Arial, sans-serif; font-size:64px; font-weight:bold; }
+    .arrow { stroke:#AAAAAA; stroke-width:3; marker-end:url(#arrowhead); }
+</style>
+
+<defs>
+  <marker id="arrowhead" markerWidth="14" markerHeight="10" refX="14" refY="5" orient="auto">
+    <polygon points="0 0, 14 5, 0 10" fill="#AAAAAA"/>
+  </marker>
+</defs>
+
+<text x="700" y="100" class="title">Gravity Claw — Unified Master Architecture Map</text>
+
+<!-- TRUST ZONES -->
+<rect x="100" y="200" width="4000" height="700" class="layer"/>
+<text x="130" y="260" class="text">Client Zone (User Environment)</text>
+
+<rect x="100" y="1000" width="4000" height="900" class="layer"/>
+<text x="130" y="1060" class="text">Application Core Zone</text>
+
+<rect x="100" y="2000" width="4000" height="900" class="layer"/>
+<text x="130" y="2060" class="text">Infrastructure & External Zone</text>
+
+<!-- CLIENT ZONE -->
+<rect x="250" y="350" width="800" height="300" class="zone"/>
+<text x="300" y="450" class="text">Next.js Frontend</text>
+<text x="300" y="500" class="text">Dashboard • Canvas • Agents</text>
+
+<rect x="1200" y="350" width="800" height="300" class="zone"/>
+<text x="1250" y="450" class="text">State Layer</text>
+<text x="1250" y="500" class="text">Zustand • React Query</text>
+
+<rect x="2150" y="350" width="800" height="300" class="zone"/>
+<text x="2200" y="450" class="text">Real-Time Channel</text>
+<text x="2200" y="500" class="text">WebSocket • SSE</text>
+
+<!-- CORE ZONE -->
+<rect x="250" y="1150" width="800" height="400" class="zone"/>
+<text x="300" y="1250" class="text">API Gateway</text>
+<text x="300" y="1300" class="text">REST • Auth • Rate Limit</text>
+
+<rect x="1200" y="1150" width="800" height="400" class="zone"/>
+<text x="1250" y="1250" class="text">Control Plane</text>
+<text x="1250" y="1300" class="text">Orchestrator • Agency • Teams</text>
+
+<rect x="2150" y="1150" width="900" height="400" class="zone"/>
+<text x="2200" y="1250" class="text">Execution Layer</text>
+<text x="2200" y="1300" class="text">Runtime • Tool Engine • Memory • Forge</text>
+
+<rect x="3300" y="1150" width="700" height="400" class="zone"/>
+<text x="3350" y="1250" class="text">Plugin System</text>
+<text x="3350" y="1300" class="text">SDK • Registry • Sandbox</text>
+
+<!-- STATE MACHINES -->
+<rect x="400" y="1650" width="1000" height="200" class="module"/>
+<text x="450" y="1750" class="text">Agent Runtime State Machine</text>
+
+<rect x="1600" y="1650" width="1000" height="200" class="module"/>
+<text x="1650" y="1750" class="text">Tool & Forge State Machines</text>
+
+<rect x="2800" y="1650" width="900" height="200" class="module"/>
+<text x="2850" y="1750" class="text">Global System State Controller</text>
+
+<!-- INFRASTRUCTURE -->
+<rect x="250" y="2150" width="900" height="400" class="zone"/>
+<text x="300" y="2250" class="text">Persistence</text>
+<text x="300" y="2300" class="text">SQLite • FTS • Vector DB</text>
+
+<rect x="1300" y="2150" width="900" height="400" class="zone"/>
+<text x="1350" y="2250" class="text">Workspace Storage</text>
+<text x="1350" y="2300" class="text">Files • Browser Profiles • Audit</text>
+
+<rect x="2350" y="2150" width="900" height="400" class="zone"/>
+<text x="2400" y="2250" class="text">External AI Providers</text>
+<text x="2400" y="2300" class="text">OpenAI • Gemini • Anthropic • xAI</text>
+
+<rect x="3350" y="2150" width="700" height="400" class="zone"/>
+<text x="3400" y="2250" class="text">Voice + OAuth</text>
+<text x="3400" y="2300" class="text">ElevenLabs • Google OAuth</text>
+
+<!-- DISTRIBUTED EXTENSION -->
+<rect x="1000" y="2750" width="2000" height="200" class="module"/>
+<text x="1100" y="2870" class="text">Optional Distributed Scaling: Worker Pool • Redis Queue • External Vector DB • Load Balancer</text>
+
+<!-- CONNECTION ARROWS -->
+<line x1="650" y1="650" x2="650" y2="1150" class="arrow"/>
+<line x1="1600" y1="650" x2="1600" y2="1150" class="arrow"/>
+<line x1="2550" y1="650" x2="2550" y2="1150" class="arrow"/>
+
+<line x1="650" y1="1550" x2="650" y2="2150" class="arrow"/>
+<line x1="1600" y1="1550" x2="1600" y2="2150" class="arrow"/>
+<line x1="2600" y1="1550" x2="2600" y2="2150" class="arrow"/>
+<line x1="3650" y1="1550" x2="3650" y2="2150" class="arrow"/>
+
+</svg>

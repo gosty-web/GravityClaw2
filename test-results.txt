@@ -1,0 +1,415 @@
+﻿
+[1m[46m RUN [49m[22m [36mv3.2.4 [39m[90mC:/Users/USER/Desktop/GravityClaw2[39m
+
+node.exe : [1m[43m 
+DEPRECATED [49m[22m 
+[33m'basic' reporter 
+is deprecated and 
+will be removed in 
+Vitest v3.
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([1m[43m    
+ DEPRE...d in Vite    
+st v3.:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+Remove 'basic' from 
+'reporters' option. 
+To match 'basic' 
+reporter 100%, use 
+configuration:
+{
+  "test": {
+    "reporters": [
+      [
+        "default",
+        {
+          "summary": 
+false
+        }
+      ]
+    ]
+  }
+}[39m
+ [32mΓ£ô[39m tests/core/event-bus.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [31mΓ¥»[39m tests/core/rate-limiter.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 83[2mms[22m[39m
+   [32mΓ£ô[39m TokenBucketRateLimiter[2m > [22mshould allow initial requests up to max tokens[32m 19[2mms[22m[39m
+   [32mΓ£ô[39m TokenBucketRateLimiter[2m > [22mshould track remaining tokens correctly[32m 6[2mms[22m[39m
+[31m   [31m├ù[31m TokenBucketRateLimiter[2m > [22mshould refill tokens over time[39m[32m 45[2mms[22m[39m
+[31m     ΓåÆ expected +0 to be 10 // Object.is equality[39m
+   [32mΓ£ô[39m TokenBucketRateLimiter[2m > [22mshould cap tokens at maxRequestsPerMinute[32m 3[2mms[22m[39m
+   [32mΓ£ô[39m TokenBucketRateLimiter[2m > [22mshould isolate buckets by key[32m 2[2mms[22m[39m
+   [32mΓ£ô[39m TokenBucketRateLimiter[2m > [22mshould cleanup stale buckets[32m 3[2mms[22m[39m
+ [31mΓ¥»[39m tests/core/agent-runtime.test.ts [2m([22m[2m7 tests[22m[2m | [22m[31m7 failed[39m[2m)[22m[33m 1504[2mms[22m[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould start in IDLE state[39m[32m 243[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould transition IDLE -> QUEUED when task enqueued[39m[32m 100[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould follow strict transition flow: QUEUED -> THINKING -> STREAMING -> IDLE[39m[32m 78[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould throw error on invalid transition[39m[32m 107[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould persist state to DB after transition[39m[33m 741[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould handle multiple tasks sequentially in queue[39m[32m 87[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+[31m   [31m├ù[31m Agent Runtime State Machine[2m > [22mshould allow transitions to ERROR or TERMINATED from any state[39m[32m 144[2mms[22m[39m
+[31m     ΓåÆ table agents has no column named status[39m
+ [32mΓ£ô[39m tests/core/env.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 38[2mms[22m[39m
+ [31mΓ¥»[39m tests/core/db.test.ts [2m([22m[2m3 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 200[2mms[22m[39m
+   [32mΓ£ô[39m Database Layer[2m > [22mshould initialize database and run migrations[32m 121[2mms[22m[39m
+   [32mΓ£ô[39m Database Layer[2m > [22mshould handle singleton instance correctly[32m 26[2mms[22m[39m
+[31m   [31m├ù[31m Database Layer[2m > [22mshould enable WAL mode[39m[32m 49[2mms[22m[39m
+[31m     ΓåÆ expected [ { journal_mode: 'wal' } ] to be 'wal' // Object.is equality[39m
+ [32mΓ£ô[39m tests/core/auth.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+{"level":30,"time":1771966008141,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","msg":"Server listening at http://127.0.0.1:4000"}
+{"level":30,"time":1771966008146,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","msg":"Server listening at http://172.26.160.1:4000"}
+{"level":30,"time":1771966008146,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","msg":"Server listening at http://172.16.0.1:4000"}
+{"level":30,"time":1771966008146,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","msg":"Server listening at http://192.168.254.206:4000"}
+{"level":30,"time":1771966008241,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-1","req":{"method":"GET","url":"/health","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+[2026-02-24 21:46:47.007 +0100] [32mINFO[39m: [36mBootstrapping Gravity Claw foundation...[39m
+    service: "gravity-claw"
+    module: "app-init"
+{"level":30,"time":1771966008265,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-1","res":{"statusCode":200},"responseTime":22.87040001153946,"msg":"request completed"}
+{"level":30,"time":1771966008272,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-2","req":{"method":"GET","url":"/metrics","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1771966008286,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-2","res":{"statusCode":200},"responseTime":13.745000004768372,"msg":"request completed"}
+{"level":30,"time":1771966008289,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-3","req":{"method":"GET","url":"/health","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1771966008291,"pid":9224,"hostname":"DESKTOP-3AQAPMJ","reqId":"req-3","res":{"statusCode":200},"responseTime":1.188400000333786,"msg":"request completed"}
+[2026-02-24 21:46:47.009 +0100] [32mINFO[39m: [36mEnvironment validated[39m
+    service: "gravity-claw"
+    module: "app-init"
+    port: 4000
+    dbPath: "data/gravity-claw.db"
+    env: "test"
+    logLevel: "info"
+[2026-02-24 21:46:47.009 +0100] [32mINFO[39m: [36mInitializing AppContainer...[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:47.057 +0100] [32mINFO[39m: [36mDatabase initialized[39m
+    service: "gravity-claw"
+    module: "database"
+    path: "C:\Users\USER\Desktop\GravityClaw2\data\gravity-claw.db"
+[2026-02-24 21:46:47.096 +0100] [32mINFO[39m: [36mApplying migration[39m
+    service: "gravity-claw"
+    module: "database"
+    migration: "001_core_tables.sql"
+[2026-02-24 21:46:47.104 +0100] [32mINFO[39m: [36mMigration applied successfully[39m
+    service: "gravity-claw"
+    module: "database"
+    migration: "001_core_tables.sql"
+[2026-02-24 21:46:47.105 +0100] [32mINFO[39m: [36mApplying migration[39m
+    service: "gravity-claw"
+    module: "database"
+    migration: "002_fts5_indexes.sql"
+[2026-02-24 21:46:47.107 +0100] [32mINFO[39m: [36mMigration applied successfully[39m
+    service: "gravity-claw"
+    module: "database"
+    migration: "002_fts5_indexes.sql"
+[2026-02-24 21:46:47.107 +0100] [32mINFO[39m: [36mAppContainer initialized Γ£ô[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:47.108 +0100] [34mDEBUG[39m: [36mEvent: system.ready[39m
+    service: "gravity-claw"
+    module: "event-bus"
+    event: "system.ready"
+[2026-02-24 21:46:47.108 +0100] [32mINFO[39m: [36mGravity Claw foundation bootstrap complete Γ£ô[39m
+    service: "gravity-claw"
+    module: "app-init"
+[2026-02-24 21:46:48.147 +0100] [32mINFO[39m: [36m
+  ≡ƒªÇ Gravity Claw running at http://localhost:4000
+  ≡ƒôè Metrics: http://localhost:4000/metrics
+  ≡ƒÆÜ Health:  http://localhost:4000/health
+[39m
+    service: "gravity-claw"
+    module: "server"
+ [32mΓ£ô[39m tests/server.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 154[2mms[22m[39m
+[2026-02-24 21:46:48.157 +0100] [32mINFO[39m: [36mBootstrapping Gravity Claw foundation...[39m
+    service: "gravity-claw"
+    module: "app-init"
+[2026-02-24 21:46:48.158 +0100] [32mINFO[39m: [36mEnvironment validated[39m
+    service: "gravity-claw"
+    module: "app-init"
+    port: 4001
+    dbPath: "data/test-server.db"
+    env: "test"
+    logLevel: "info"
+[2026-02-24 21:46:48.158 +0100] [32mINFO[39m: [36mInitializing AppContainer...[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:48.159 +0100] [32mINFO[39m: [36mAppContainer initialized Γ£ô[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:48.159 +0100] [34mDEBUG[39m: [36mEvent: system.ready[39m
+    service: "gravity-claw"
+    module: "event-bus"
+    event: "system.ready"
+[2026-02-24 21:46:48.159 +0100] [32mINFO[39m: [36mGravity Claw foundation bootstrap complete Γ£ô[39m
+    service: "gravity-claw"
+    module: "app-init"
+[2026-02-24 21:46:48.294 +0100] [32mINFO[39m: [36mShutting down Gravity Claw...[39m
+    service: "gravity-claw"
+    module: "app-init"
+[2026-02-24 21:46:48.295 +0100] [32mINFO[39m: [36mShutting down AppContainer...[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:48.295 +0100] [34mDEBUG[39m: [36mEvent: system.shutting_down[39m
+    service: "gravity-claw"
+    module: "event-bus"
+    event: "system.shutting_down"
+[2026-02-24 21:46:48.306 +0100] [32mINFO[39m: [36mDatabase connection closed[39m
+    service: "gravity-claw"
+    module: "database"
+[2026-02-24 21:46:48.306 +0100] [32mINFO[39m: [36mAppContainer shutdown complete[39m
+    service: "gravity-claw"
+    module: "container"
+[2026-02-24 21:46:48.306 +0100] [32mINFO[39m: [36mGravity Claw shutdown complete[39m
+    service: "gravity-claw"
+    module: "app-init"
+ [32mΓ£ô[39m tests/sanity.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 8[2mms[22m[39m
+
+
+[31mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»[39m[1m[41m 
+Failed Tests 9 [49m[
+22m[31mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»[39m
+
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould start in 
+IDLE state
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould 
+transition IDLE -> 
+QUEUED when task 
+enqueued
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould follow 
+strict transition 
+flow: QUEUED -> 
+THINKING -> STREAMING 
+-> IDLE
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould throw 
+error on invalid 
+transition
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould persist 
+state to DB after 
+transition
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould handle 
+multiple tasks 
+sequentially in queue
+[41m[1m FAIL 
+[22m[49m tests/core/
+agent-runtime.test.ts
+[2m > [22mAgent 
+Runtime State 
+Machine[2m > 
+[22mshould allow 
+transitions to ERROR 
+or TERMINATED from 
+any state
+[31m[1mSqliteError[
+22m: table agents has 
+no column named 
+status[39m
+[90m [2mΓ¥»[22m 
+Database.prepare node_
+modules/better-sqlite3
+/lib/methods/wrappers.
+js:[2m5:21[22m[39m
+[36m [2mΓ¥»[22m tes
+ts/core/agent-runtime.
+test.ts:[2m27:8[22m
+[39m
+    [90m 25| [39m   
+ 
+    [90m 26| [39m   
+ [90m// Seed 
+agent[39m
+    [90m 27| [39m   
+ db.prepare("INSERT 
+INTO agents (id, 
+name, role, model, 
+provider_idΓÇª
+    [90m   | [39m   
+    [31m^[39m
+    [90m 28| [39m   
+   [33m.[39m[34mrun
+[39m(agentId[33m,[3
+9m [32m'Test 
+Bot'[39m[33m,[39m 
+[32m'Tester'[39m[33m
+,[39m [32m'gpt-4'[3
+9m[33m,[39m [32m'op
+enai'[39m[33m,[39m 
+[32m'IDLE'[39m)[33m
+;[39m
+    [90m 29| [39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»Γ
+Ä»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/9]ΓÄ
+»[22m[39m
+
+[41m[1m FAIL 
+[22m[49m tests/core/
+db.test.ts[2m > 
+[22mDatabase 
+Layer[2m > 
+[22mshould enable 
+WAL mode
+[31m[1mAssertionErro
+r[22m: expected [ { 
+journal_mode: 'wal' } 
+] to be 'wal' // 
+Object.is 
+equality[39m
+
+[32m- Expected:[39m 
+"wal"
+
+[31m+ Received:[39m 
+[
+  {
+    "journal_mode": 
+"wal",
+  },
+]
+
+[36m [2mΓ¥»[22m tes
+ts/core/db.test.ts:[2
+m55:25[22m[39m
+    [90m 53| [39m   
+ [35mconst[39m 
+journalMode 
+[33m=[39m db[33m.[
+39m[34mpragma[39m([
+32m'journal_mode'[39m
+)[33m;[39m
+    [90m 54| [39m   
+ // Result is usually 
+[{journal_mode: 
+'wal'}] or just 'wal' 
+dependiΓÇª
+    [90m 55| [39m   
+ [34mexpect[39m(jour
+nalMode)[33m.[39m[3
+4mtoBe[39m([32m'wal'
+[39m)[33m;[39m
+    [90m   | [39m   
+                     
+[31m^[39m
+    [90m 56| [39m  
+})[33m;[39m
+    [90m 57| 
+[39m})[33m;[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»Γ
+Ä»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/9]ΓÄ
+»[22m[39m
+
+[41m[1m FAIL 
+[22m[49m tests/core/
+rate-limiter.test.ts[
+2m > [22mTokenBucketR
+ateLimiter[2m > 
+[22mshould refill 
+tokens over time
+[31m[1mAssertionErro
+r[22m: expected +0 
+to be 10 // Object.is 
+equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 10[39m
+[31m+ 0[39m
+
+[36m [2mΓ¥»[22m tes
+ts/core/rate-limiter.t
+est.ts:[2m59:36[22m
+[39m
+    [90m 57| [39m   
+ [90m// Advance 10 
+seconds[39m
+    [90m 58| [39m   
+ vi[33m.[39m[34madv
+anceTimersByTime[39m(
+[34m10000[39m)[33m;
+[39m
+    [90m 59| [39m   
+ [34mexpect[39m(limi
+ter[33m.[39m[34mrem
+aining[39m(key))[33m
+.[39m[34mtoBe[39m(
+[34m10[39m)[33m;[39
+m
+    [90m   | [39m   
+                      
+          [31m^[39m
+    [90m 60| [39m  
+})[33m;[39m
+    [90m 61| [39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»Γ
+Ä»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/9]ΓÄ
+»[22m[39m
+
+
+[2m Test Files [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (8)[39m
+[2m      Tests [22m [1m[31m9 failed[39m[22m[2m | [22m[1m[32m27 passed[39m[22m[90m (36)[39m
+[2m   Start at [22m 21:46:39
+[2m   Duration [22m 9.15s[2m (transform 2.79s, setup 0ms, collect 9.02s, tests 2.04s, environment 6ms, prepare 5.55s)[22m
+

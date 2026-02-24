@@ -1,0 +1,37 @@
+{
+  "name": "gravity-claw",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Gravity Claw — Local-first, self-hosted AI operating system for autonomous agents",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node --import tsx src/server.ts",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run test"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@fastify/helmet": "^12.0.0",
+    "better-sqlite3": "^11.0.0",
+    "fastify": "^5.2.0",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "playwright": "^1.58.2",
+    "playwright-core": "^1.58.2",
+    "prom-client": "^15.1.0",
+    "uuid": "^9.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.12.0",
+    "@types/uuid": "^9.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0",
+    "vitest": "^3.0.0"
+  }
+}

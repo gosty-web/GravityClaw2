@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="3200" height="2200" xmlns="http://www.w3.org/2000/svg">
+
+<style>
+    .layer { fill:#0B0F14; stroke:#00C2FF; stroke-width:4; rx:30; ry:30; }
+    .module { fill:#111827; stroke:#38BDF8; stroke-width:2; rx:18; ry:18; }
+    .text { fill:#FFFFFF; font-family:Arial, sans-serif; font-size:26px; }
+    .title { fill:#00C2FF; font-family:Arial, sans-serif; font-size:56px; font-weight:bold; }
+    .arrow { stroke:#AAAAAA; stroke-width:3; marker-end:url(#arrowhead); }
+</style>
+
+<defs>
+  <marker id="arrowhead" markerWidth="12" markerHeight="8" refX="12" refY="4" orient="auto">
+    <polygon points="0 0, 12 4, 0 8" fill="#AAAAAA"/>
+  </marker>
+</defs>
+
+<text x="700" y="100" class="title">Gravity Claw — Enterprise Architecture Blueprint</text>
+
+<!-- FRONTEND LAYER -->
+<rect x="100" y="200" width="3000" height="350" class="layer"/>
+<text x="130" y="260" class="text">Frontend Layer (Next.js)</text>
+
+<rect x="200" y="320" width="500" height="150" class="module"/>
+<text x="230" y="400" class="text">Dashboard + Agents UI</text>
+
+<rect x="800" y="320" width="500" height="150" class="module"/>
+<text x="830" y="400" class="text">Canvas + Live Feed</text>
+
+<rect x="1400" y="320" width="500" height="150" class="module"/>
+<text x="1430" y="400" class="text">Provider + Settings</text>
+
+<rect x="2000" y="320" width="500" height="150" class="module"/>
+<text x="2030" y="400" class="text">Plugin UI Extensions</text>
+
+<!-- API LAYER -->
+<rect x="100" y="650" width="3000" height="300" class="layer"/>
+<text x="130" y="710" class="text">API & Gateway Layer</text>
+
+<rect x="250" y="760" width="600" height="130" class="module"/>
+<text x="280" y="830" class="text">REST API Routes</text>
+
+<rect x="1000" y="760" width="600" height="130" class="module"/>
+<text x="1030" y="830" class="text">WebSocket + SSE</text>
+
+<rect x="1750" y="760" width="600" height="130" class="module"/>
+<text x="1780" y="830" class="text">Auth + Rate Limiting</text>
+
+<!-- CONTROL PLANE -->
+<rect x="100" y="1050" width="3000" height="350" class="layer"/>
+<text x="130" y="1110" class="text">Control Plane</text>
+
+<rect x="300" y="1180" width="600" height="160" class="module"/>
+<text x="330" y="1250" class="text">Global Orchestrator</text>
+
+<rect x="1050" y="1180" width="600" height="160" class="module"/>
+<text x="1080" y="1250" class="text">Agency + Team Managers</text>
+
+<rect x="1800" y="1180" width="600" height="160" class="module"/>
+<text x="1830" y="1250" class="text">Plugin Registry + Loader</text>
+
+<!-- EXECUTION LAYER -->
+<rect x="100" y="1500" width="3000" height="450" class="layer"/>
+<text x="130" y="1560" class="text">Execution Layer</text>
+
+<rect x="250" y="1650" width="600" height="200" class="module"/>
+<text x="280" y="1730" class="text">Agent Runtime</text>
+<text x="280" y="1770" class="text">State Machine + Reflection</text>
+
+<rect x="950" y="1650" width="600" height="200" class="module"/>
+<text x="980" y="1730" class="text">Tool Engine</text>
+<text x="980" y="1770" class="text">Browser | Terminal | FS</text>
+
+<rect x="1650" y="1650" width="600" height="200" class="module"/>
+<text x="1680" y="1730" class="text">Memory Engine</text>
+<text x="1680" y="1770" class="text">FTS + Vector + RAG</text>
+
+<rect x="2350" y="1650" width="600" height="200" class="module"/>
+<text x="2380" y="1730" class="text">Forge Sandbox</text>
+<text x="2380" y="1770" class="text">Skill Generator</text>
+
+<!-- STORAGE LAYER -->
+<rect x="100" y="2050" width="1400" height="120" class="layer"/>
+<text x="130" y="2120" class="text">Persistence: SQLite | Vector DB | Workspace FS | Audit Logs</text>
+
+<!-- EXTERNAL SERVICES -->
+<rect x="1700" y="2050" width="1400" height="120" class="layer"/>
+<text x="1730" y="2120" class="text">External Providers: OpenAI | Gemini | Anthropic | xAI | ElevenLabs | OAuth</text>
+
+<!-- Arrows connecting layers -->
+<line x1="1600" y1="550" x2="1600" y2="650" class="arrow"/>
+<line x1="1600" y1="950" x2="1600" y2="1050" class="arrow"/>
+<line x1="1600" y1="1400" x2="1600" y2="1500" class="arrow"/>
+<line x1="800" y1="1950" x2="800" y2="2050" class="arrow"/>
+<line x1="2400" y1="1950" x2="2400" y2="2050" class="arrow"/>
+
+</svg>

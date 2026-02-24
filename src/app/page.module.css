@@ -1,0 +1,553 @@
+/* Gravity Claw | Auto-generated file
+ * Source spec references: Gravity_Claw_Frontend_Architecture §3, §4, §5
+ * Purpose: Page-level styles for three-panel layout
+ * Date: 2026-02-24
+ */
+
+/* ─── Auth Screen ─────────────────────────────────────────────────────────── */
+.authScreen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(circle at 50% 30%, rgba(123, 92, 250, 0.08), transparent 60%),
+    var(--color-bg-primary);
+}
+
+.authCard {
+  text-align: center;
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  max-width: 420px;
+  width: 100%;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.logoIcon {
+  font-size: 2rem;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--color-accent), #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.authSubtitle {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-lg);
+  font-size: 0.9rem;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  text-align: left;
+}
+
+.authForm label {
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.authForm input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+}
+
+.authButton {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--color-accent), #9178ff);
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all var(--transition-fast);
+}
+
+.authButton:hover:not(:disabled) {
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-1px);
+}
+
+.authButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.authHint {
+  margin-top: var(--space-md);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.authHint code {
+  font-family: var(--font-mono);
+  background: var(--color-bg-tertiary);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* ─── App Shell ───────────────────────────────────────────────────────────── */
+.app {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr var(--feed-width);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ─── Sidebar ─────────────────────────────────────────────────────────────── */
+.sidebar {
+  background: var(--color-bg-secondary);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sidebarHeader h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--color-accent), #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logoSmall {
+  font-size: 1.3rem;
+}
+
+.section {
+  flex: 1;
+  padding: var(--space-md);
+  overflow-y: auto;
+}
+
+.section h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.createAgent {
+  display: flex;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+.createAgent input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+}
+
+.createButton {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.createButton:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+  box-shadow: var(--shadow-glow);
+}
+
+.createButton:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.agentList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.agentItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  width: 100%;
+  text-align: left;
+  transition: background var(--transition-fast);
+}
+
+.agentItem:hover {
+  background: var(--color-bg-hover);
+}
+
+.agentSelected {
+  background: var(--color-bg-active) !important;
+  border: 1px solid var(--color-border-active);
+}
+
+.agentDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.agentName {
+  font-size: 0.9rem;
+  font-weight: 500;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.agentRole {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.statusBar {
+  padding: var(--space-sm) var(--space-md);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.statusOk {
+  background: var(--color-success);
+}
+
+.statusErr {
+  background: var(--color-error);
+}
+
+/* ─── Main Chat ───────────────────────────────────────────────────────────── */
+.main {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-bg-primary);
+}
+
+.chatHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+}
+
+.chatHeader h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.chatModel {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  padding: 2px 8px;
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-full);
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.welcomeMsg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: var(--space-sm);
+  color: var(--color-text-muted);
+}
+
+.welcomeIcon {
+  font-size: 3rem;
+  opacity: 0.5;
+}
+
+.welcomeMsg h3 {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+}
+
+.message {
+  display: flex;
+  gap: var(--space-md);
+  animation: fadeIn 0.3s ease-out;
+  max-width: 85%;
+}
+
+.message_user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message_assistant {
+  align-self: flex-start;
+}
+
+.message_system {
+  align-self: center;
+  opacity: 0.7;
+  font-size: 0.85rem;
+}
+
+.messageRole {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-tertiary);
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.messageContent {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  max-width: 100%;
+}
+
+.message_user .messageContent {
+  background: linear-gradient(135deg, var(--color-accent), #6d4de0);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message_assistant .messageContent {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-bottom-left-radius: 4px;
+}
+
+.messageContent pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.thinking {
+  color: var(--color-text-muted);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* ─── Input Area ──────────────────────────────────────────────────────────── */
+.inputArea {
+  padding: var(--space-md) var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-end;
+  background: var(--color-bg-secondary);
+}
+
+.inputArea textarea {
+  flex: 1;
+  resize: none;
+  min-height: 44px;
+  max-height: 200px;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.inputArea textarea:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px var(--color-accent-glow);
+}
+
+.sendButton {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--color-accent);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.sendButton:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+  box-shadow: var(--shadow-glow);
+  transform: scale(1.05);
+}
+
+.sendButton:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ─── No Agent Selected ──────────────────────────────────────────────────── */
+.noAgent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: var(--space-md);
+  color: var(--color-text-muted);
+}
+
+.noAgentIcon {
+  font-size: 4rem;
+  opacity: 0.3;
+}
+
+.noAgent h2 {
+  font-size: 1.3rem;
+  color: var(--color-text-secondary);
+}
+
+/* ─── Feed Panel ──────────────────────────────────────────────────────────── */
+.feedPanel {
+  background: var(--color-bg-secondary);
+  border-left: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.feedHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.feedHeader h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.refreshBtn {
+  font-size: 1.2rem;
+  opacity: 0.5;
+  transition: all var(--transition-fast);
+}
+
+.refreshBtn:hover {
+  opacity: 1;
+  transform: rotate(180deg);
+}
+
+.feedList {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-sm);
+}
+
+.feedItem {
+  display: flex;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  margin-bottom: 2px;
+  animation: slideInFromLeft 0.3s ease-out;
+  transition: background var(--transition-fast);
+}
+
+.feedItem:hover {
+  background: var(--color-bg-hover);
+}
+
+.feedIcon {
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.feedTitle {
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.feedDetail {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.feed_error .feedTitle {
+  color: var(--color-error);
+}
+
+.feed_warn .feedTitle {
+  color: var(--color-warning);
+}
+
+/* ─── Empty States ────────────────────────────────────────────────────────── */
+.emptyState {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  padding: var(--space-lg);
+}

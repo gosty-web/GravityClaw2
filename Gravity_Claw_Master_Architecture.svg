@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="2400" height="1600" xmlns="http://www.w3.org/2000/svg">
+<style>
+    .box { fill:#111827; stroke:#00C2FF; stroke-width:3; rx:20; ry:20; }
+    .text { fill:#FFFFFF; font-family:Arial, sans-serif; font-size:28px; }
+    .title { fill:#00C2FF; font-family:Arial, sans-serif; font-size:48px; font-weight:bold; }
+    .arrow { stroke:#AAAAAA; stroke-width:3; marker-end:url(#arrowhead); }
+</style>
+
+<defs>
+  <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+    <polygon points="0 0, 10 3.5, 0 7" fill="#AAAAAA"/>
+  </marker>
+</defs>
+
+<text x="600" y="80" class="title">Gravity Claw — Master Architecture Diagram</text>
+
+<!-- Frontend -->
+<rect x="100" y="200" width="500" height="200" class="box"/>
+<text x="200" y="290" class="text">Frontend (Next.js UI)</text>
+
+<!-- API Layer -->
+<rect x="800" y="200" width="500" height="200" class="box"/>
+<text x="900" y="290" class="text">API Layer + Auth + Rate Limit</text>
+
+<!-- Control Plane -->
+<rect x="1500" y="200" width="600" height="250" class="box"/>
+<text x="1600" y="290" class="text">Orchestrator</text>
+<text x="1600" y="330" class="text">Agency + Team Managers</text>
+
+<!-- Runtime -->
+<rect x="800" y="600" width="600" height="300" class="box"/>
+<text x="900" y="690" class="text">Agent Runtime</text>
+<text x="900" y="730" class="text">Context + Reflection Loop</text>
+
+<!-- Tools -->
+<rect x="1500" y="650" width="700" height="350" class="box"/>
+<text x="1600" y="740" class="text">Tool Registry</text>
+<text x="1600" y="780" class="text">Browser | Terminal | FS</text>
+<text x="1600" y="820" class="text">Memory | Voice | Forge</text>
+
+<!-- Storage -->
+<rect x="300" y="1100" width="700" height="300" class="box"/>
+<text x="400" y="1190" class="text">SQLite + FTS</text>
+<text x="400" y="1230" class="text">Vector DB</text>
+<text x="400" y="1270" class="text">Workspace Files</text>
+
+<!-- Providers -->
+<rect x="1500" y="1100" width="700" height="300" class="box"/>
+<text x="1600" y="1190" class="text">OpenAI | Gemini</text>
+<text x="1600" y="1230" class="text">Anthropic | xAI</text>
+<text x="1600" y="1270" class="text">ElevenLabs</text>
+
+<!-- Arrows -->
+<line x1="600" y1="300" x2="800" y2="300" class="arrow"/>
+<line x1="1300" y1="300" x2="1500" y2="300" class="arrow"/>
+<line x1="1050" y1="400" x2="1050" y2="600" class="arrow"/>
+<line x1="1400" y1="750" x2="1500" y2="750" class="arrow"/>
+<line x1="900" y1="900" x2="650" y2="1100" class="arrow"/>
+<line x1="1800" y1="1000" x2="1800" y2="1100" class="arrow"/>
+
+</svg>
